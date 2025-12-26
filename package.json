@@ -1,0 +1,43 @@
+{
+<<<<<<< HEAD
+  "name": "product-show",
+=======
+  "name": "product-display",
+>>>>>>> 6f005affc5cff6b6dab24e8ab7560e4da4e1af1d
+  "license": "0BSD",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "expo": "~54.0.30",
+    "expo-status-bar": "~3.0.9",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+<<<<<<< HEAD
+    "@expo/vector-icons": "^14.0.0"
+=======
+    "@react-navigation/native": "^6.1.9",
+    "@react-navigation/stack": "^6.3.20",
+    "@react-navigation/bottom-tabs": "^6.5.11",
+    "react-native-screens": "~4.1.0",
+    "react-native-safe-area-context": "4.14.0",
+    "react-native-gesture-handler": "~2.20.2",
+    "@expo/vector-icons": "^14.0.4",
+    "react-native-reanimated": "~4.0.0",
+    "expo-linear-gradient": "~14.0.1",
+    "@react-native-async-storage/async-storage": "1.23.1"
+>>>>>>> 6f005affc5cff6b6dab24e8ab7560e4da4e1af1d
+  },
+  "private": true,
+  "expo": {
+    "plugins": [
+      "expo-notifications",
+      "expo-camera"
+    ]
+  }
+}

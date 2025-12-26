@@ -1,0 +1,38 @@
+{
+  "expo": {
+<<<<<<< HEAD
+    "name": "product-show",
+    "slug": "product-show",
+=======
+    "name": "product-display",
+    "slug": "product-display",
+>>>>>>> 6f005affc5cff6b6dab24e8ab7560e4da4e1af1d
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+<<<<<<< HEAD
+}
+=======
+}
+>>>>>>> 6f005affc5cff6b6dab24e8ab7560e4da4e1af1d
